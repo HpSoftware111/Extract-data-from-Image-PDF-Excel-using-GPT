@@ -1,0 +1,16 @@
+temp_uploads
+.env
+
+# SQLite database and storage
+data/
+*.db
+*.db-journal
+
+.pycache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+env/

@@ -1,0 +1,53 @@
+.toolTipContainer {
+    background-color: #FF748D;
+    border: none;
+    outline: none;
+    color: white;
+    width: 113px;
+    height: 77px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins';
+    display: flex;
+    flex-direction: column;
+}
+
+
+.item_title {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+    display: flex;
+    gap:2px;
+}
+
+.value {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.item_date {
+    font-family: 'Poppins';
+    color: white;
+    opacity: 70%;
+    font-weight: 400;
+    font-size: 12px;
+}
+
+/* #chartContainer .apexcharts-tooltip {
+    color: #000000;
+  } */
+
+#chartContainer .apexcharts-tooltip .apexcharts-tooltip-series-group.active {
+    background: #FF748D !important;
+}
+
+.apexcharts-gridline {
+    stroke-width: 0.3px;
+    width: 80%;
+}

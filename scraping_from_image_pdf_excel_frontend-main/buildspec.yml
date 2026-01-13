@@ -1,0 +1,22 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 18
+    commands:
+      - yarn install
+  pre_build:
+    commands:
+      - echo "VITE_HOSTING_BUCKET_NAME=${VITE_HOSTING_BUCKET_NAME}" >> .env
+      - echo "VITE_CLOUDFRONT_DISTRIBUTION_ID=${VITE_CLOUDFRONT_DISTRIBUTION_ID}" >> .env
+      - echo "VITE_AWS_COGNITO_USER_POOL_ID=${VITE_AWS_COGNITO_USER_POOL_ID}" >> .env
+      - echo "VITE_AWS_COGNITO_CLIENT_ID=${VITE_AWS_COGNITO_CLIENT_ID}" >> .env
+      - cat .env
+  build:
+    commands:
+      - yarn build
+  post_build:
+    commands:
+      - aws s3 sync dist/ s3://${VITE_HOSTING_BUCKET_NAME}
+      - aws cloudfront create-invalidation --distribution-id ${VITE_CLOUDFRONT_DISTRIBUTION_ID} --paths "/*"

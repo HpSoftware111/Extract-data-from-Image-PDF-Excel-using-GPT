@@ -1,0 +1,312 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.swiper {
+  padding-bottom: 32px !important;
+}
+
+.swiper-pagination {
+  bottom: 0px !important;
+}
+
+.swiper-pagination-bullet {
+  background-color: #9B878B !important;
+  width: 8px;
+  height: 8px;
+  margin-left: 8px !important;
+  margin-right: 8px !important;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #DC425F !important;
+  width: 32px !important;
+  border-radius: 18px !important;
+}
+
+.myInsightBar .swiper-pagination-bullet-active {
+  background-color: #131313 !important;
+  width: 32px !important;
+  border-radius: 18px !important;
+}
+
+/* .MuiDrawer-paper {
+  width: 280px !important;
+} */
+
+.mui-ltr-1bn6xon-MuiFormHelperText-root {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+  font-size: 14px !important;
+}
+
+.mySwiper .swiper-pagination-bullets {
+  display: none !important;
+}
+
+.mySwiper {
+  padding-bottom: 0 !important;
+}
+
+.MuiStack-root {
+  padding-top: 4px !important;
+}
+
+span.mui-ltr-1m1b3bh {
+  right: 30px !important;
+}
+
+.MuiTooltip-tooltip {
+  padding: 0 !important;
+}
+
+.myCustomList {
+  padding: 0 !important;
+}
+
+.custom-table-container::-webkit-scrollbar {
+  width: 4px;
+  background-color: transparent;
+}
+
+.custom-table-container::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #D8D8D8;
+}
+
+.custom-scroll-bar::-webkit-scrollbar {
+  width: 4px;
+  background-color: transparent;
+}
+
+.custom-scroll-bar::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #D8D8D8;
+}
+
+.custom-suvery-vertical-scroll::-webkit-scrollbar {
+  width: 4px;
+  background-color: transparent;
+}
+
+.custom-suvery-vertical-scroll::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #D8D8D8;
+}
+
+
+
+.ab-tooltip::-webkit-scrollbar {
+  height: 5px;
+  background-color: transparent;
+  margin-top: 10px;
+}
+
+.myCustomList::-webkit-scrollbar {
+  width: 4px;
+  background-color: transparent;
+}
+
+.myCustomList::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #D8D8D8;
+}
+
+
+.scroll-horizontal::-webkit-scrollbar {
+  height: 4px;
+  background-color: transparent;
+}
+
+.scroll-horizontal:hover::-webkit-scrollbar-thumb {
+  background-color: #D8D8D8;
+}
+
+
+.myLeftSideBar::-webkit-scrollbar {
+  width: 4px;
+  background-color: transparent;
+}
+
+.myLeftSideBar:hover::-webkit-scrollbar-thumb {
+  background-color: #D8D8D8;
+}
+
+.myLeftSideBar::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: transparent;
+}
+
+.myInsightBar::-webkit-scrollbar {
+  height: 17px;
+  background-color: transparent;
+}
+
+.myInsightBar::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #D8D8D8;
+}
+
+.myScrollbar::-webkit-scrollbar {
+  width: 7px;
+  background-color: transparent;
+}
+
+.myScrollbar::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #D8D8D8;
+}
+
+.promptScrollbar::-webkit-scrollbar {
+  width: 7px;
+  background-color: transparent;
+}
+
+.promptScrollbar::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #D8D8D8;
+}
+
+.mui-ltr-8qxk6b-MuiAutocomplete-listbox .MuiAutocomplete-option.Mui-focused {
+  background-color: transparent !important;
+}
+
+.mui-ltr-8qxk6b-MuiAutocomplete-listbox .MuiAutocomplete-option[aria-selected="true"] {
+  background-color: transparent !important;
+}
+
+.MuiAutocomplete-option {
+  border-bottom: 1px solid #E5E5E5;
+  border-radius: 0 !important;
+  background-color: transparent !important;
+}
+
+.MuiStepper-horizontal {
+  justify-content: space-between !important;
+}
+
+@media screen and (max-width: 640px) {
+  .notifi-popover span.mui-ltr-1m1b3bh {
+    right: 82px !important;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .MuiTableContainer-root::-webkit-scrollbar {
+    height: 5px;
+    background-color: transparent;
+  }
+
+  .MuiTableContainer-root::-webkit-scrollbar-thumb {
+    height: 5px;
+    background-color: #D8D8D8;
+  }
+}
+
+.topic-feedback-card ::-webkit-scrollbar {
+  height: 7px;
+  background-color: transparent;
+}
+
+.topic-feedback-card ::-webkit-scrollbar-thumb {
+  height: 7px;
+  background-color: #D8D8D8;
+}
+
+.feedback-card-comment::-webkit-scrollbar {
+  width: 7px;
+  background-color: transparent;
+}
+
+.feedback-card-comment::-webkit-scrollbar-thumb {
+  width: 7px;
+  background-color: #D8D8D8;
+}
+
+@media screen and (max-width: 640px) {
+  ::-webkit-scrollbar {
+    height: 5px !important;
+    width: 5px !important;
+    background-color: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    height: 5px;
+    width: 5px !important;
+    background-color: #D8D8D8;
+  }
+}
+
+.notes-container {
+  overflow: hidden;
+  /* Disable default browser scrolling */
+  position: relative;
+}
+
+.notes-scrollable {
+  overflow: auto;
+  height: 100%;
+  /* Ensure the child takes up the full height */
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* IE and Edge */
+}
+
+.pac-container {
+  z-index: 9999 !important;
+}
+
+.notes-scrollable::-webkit-scrollbar {
+  display: none;
+  /* Webkit-based browsers */
+}
+
+
+::-webkit-scrollbar {
+  width: 13px;
+  background-color: transparent;
+}
+
+.MuiInputBase-root .MuiOutlinedInput-root .MuiInputBase-colorPrimary .MuiInputBase-fullWidth .muiinput .Mui-focused {
+  border-width: 1;
+  border-color: '#82C441' !important;
+}
+
+/* MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth Mui-focused MuiInputBase-formControl MuiInputBase-multiline mui-ltr-1xuidw-MuiInputBase-root-MuiOutlinedInput-root */
+
+::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #D8D8D8;
+}
+
+.user-list-table-head th {
+  @apply !rounded-b-none;
+  @apply !bg-table-head;
+  @apply !h-[56px];
+}
+
+.topic-list-table-head th {
+  @apply !rounded-none;
+  @apply !bg-table-head;
+  @apply !h-[44px];
+}
+
+.topic-list-table-top th {
+  @apply !rounded-b-none;
+  @apply !rounded-t-lg;
+  @apply !bg-white;
+  @apply !h-[48px];
+  @apply border border-gray-50;
+}
+
+.MuiPaper-root {
+  @apply !rounded-b-none;
+  /* @apply !rounded-t-2xl ; */
+}
+
+
+.user-list-table td {
+  @apply !px-[16px];
+  @apply !py-[6px];
+}
